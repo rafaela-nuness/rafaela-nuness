@@ -1,38 +1,43 @@
-<!-- Banner do Topo -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18&height=180&section=header&text=Rafaela%20Nunes&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Desenvolvedora%20%7C%20Estudante%20de%20Tecnologia&descAlignY=55&descSize=16" />
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:67D5E8,50:8B8CF6,100:F2A6D8&height=190&section=header&text=Rafaela%20Nunes&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=technology%20%2B%20creativity&descAlignY=60&descSize=16" width="100%" /><a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=500&size=19&duration=3000&pause=900&color=8B8CF6&center=true&vCenter=true&width=600&lines=Desenvolvimento+Web;Interfaces+%26+experi%C3%AAncias+digitais;Aprendendo%2C+criando+e+evoluindo+%E2%9C%A8" alt="Animação de texto" />
+</a><p>
+  <img src="https://img.shields.io/badge/ESTUDANTE%20DE%20TECNOLOGIA-8B8CF6?style=flat-square&labelColor=202033" />
+  <img src="https://img.shields.io/badge/EM%20CONSTRU%C3%87%C3%83O-67CFE0?style=flat-square&labelColor=202033" />
+</p></div>✦ Um pouco sobre mim
+Oi! Eu sou a Rafaela — estudante de tecnologia e apaixonada pela possibilidade de transformar ideias em experiências digitais.
 
-### ✨ Sobre mim
+Gosto especialmente da parte visual do desenvolvimento: criar páginas, explorar interfaces, pensar em detalhes e descobrir como design e programação podem trabalhar juntos.
+- ◇ Estudando Desenvolvimento de Sistemas.
+- ◇ Explorando desenvolvimento web, UI e design de interfaces.
+- ◇ Aprendendo sobre Python, cloud e inteligência artificial.
+- ◇ Sempre buscando aprender algo novo e transformar estudos em projetos.
 
-Olá! Eu sou a **Rafaela** 👋  
-- 🔭 Atualmente estou a estudar e a desenvolver projetos na área de tecnologia.
-- 🌱 A aprender mais sobre desenvolvimento web, programação e boas práticas.
-- 💬 Pergunta-me sobre os meus projetos aqui do GitHub!
-- 📫 Como falar comigo: **[LinkedIn](https://linkedin.com)** | **[E-mail](mailto:seuemail@exemplo.com)**
+✦ Meu universo tech
+<div align="center">01 — Desenvolvimento	02 — Explorando
+HTML · CSS · JavaScript	Python · Azure · IA
+Interfaces e páginas web	Cloud e novas tecnologias
 
----
 
-### 🛠️ Tecnologias e Ferramentas
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="35" alt="html5 logo" />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="35" alt="css3 logo" />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="35" alt="javascript logo" />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="35" alt="python logo" />
-  <img width="10" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="35" alt="git logo" />
-</div>
-
----
-
-### 📊 Estatísticas do GitHub
-
+<img src="https://skillicons.dev/icons?i=html,css,js,python,git,github,vscode&theme=light" alt="Tecnologias e ferramentas" /></div><sub>Ferramentas e tecnologias que fazem parte dos meus estudos e projetos — sempre aprendendo e evoluindo.</sub>
+✦ Projetos & experimentos
+Gosto de aprender colocando a mão na massa. Aqui você encontra projetos, testes e ideias que estou desenvolvendo ao longo da minha jornada.
+<div align="center"><a href="https://github.com/rafaela-nuness?tab=repositories">
+  <img src="https://img.shields.io/badge/MEUS%20REPOSIT%C3%93RIOS-8B8CF6?style=for-the-badge&logo=github&logoColor=white" />
+</a></div>✦ GitHub em números
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=rafaela-nuness&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rafaela-nuness&layout=compact&langs_count=6&theme=tokyonight"/>
-</div>
+  <img height="155" src="https://github-readme-stats.vercel.app/api?username=rafaela-nuness&show_icons=true&hide_border=true&bg_color=00000000&title_color=8B8CF6&icon_color=67CFE0&text_color=77758A&rank_icon=github" alt="Estatísticas do GitHub" />
+  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rafaela-nuness&layout=compact&hide_border=true&bg_color=00000000&title_color=8B8CF6&text_color=77758A" alt="Linguagens mais utilizadas" />
+</div>✦ Vamos nos conectar?
+Se você também gosta de tecnologia, criatividade e boas ideias, será um prazer trocar experiências!
+<div align="center"><a href="https://github.com/rafaela-nuness">
+  <img src="https://img.shields.io/badge/GitHub-202033?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<!-- Troque o link abaixo pelo endereço do seu LinkedIn -->
+<a href="SEU_LINKEDIN_AQUI">
+  <img src="https://img.shields.io/badge/LinkedIn-8B8CF6?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
 
-<!-- Banner do Rodapé -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18&height=100&section=footer" />
+
+<em>“Um commit de cada vez. Uma ideia de cada vez.”</em>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F2A6D8,50:8B8CF6,100:67D5E8&height=100&section=footer" width="100%" /></div>
