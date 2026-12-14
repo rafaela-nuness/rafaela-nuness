@@ -1,80 +1,64 @@
-<!-- BANNER EDITORIAL TOPO (Alto contraste rosa intenso e branco) -->
+<!-- 1. BANNER PRINCIPAL EDITORIAL -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:FFB6C1,50:FF69B4,100:D81B60&height=210&section=header&text=RAFAELA%20NUNES&fontSize=52&fontColor=FFFFFF&fontAlignY=45&desc=CREATIVE%20DEVELOPER%20%E2%80%A2%20PORTFOLIO&descAlignY=68&descSize=14" />
+  <img src="./banner-topo.png" width="100%" alt="Rafaela Nunes Banner" />
 </div>
 
 <br/>
 
-<!-- BLOCO DE DESTAQUE CENTRAL (Inspirado no card principal da referência) -->
+<!-- 2. BLOCO DE APRESENTAÇÃO LIMPO (Sem bordas de tabela) -->
 <div align="center">
-  <table>
-    <tr>
-      <td width="100%" align="center" bgcolor="#FFF0F5">
-        <br/>
-        <h3>✦ <i>Welcome to my digital space</i> ✦</h3>
-        <p>
-          Desenvolvedora apaixonada por criar interfaces limpas, código bem estruturado e experiências digitais com personalidade.
-        </p>
-        <p>
-          <a href="https://linkedin.com"><img src="https://img.shields.io/badge/LINKEDIN-D81B60?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-          <a href="mailto:seuemail@exemplo.com"><img src="https://img.shields.io/badge/E--MAIL-FF69B4?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-          <a href="https://github.com/rafaela-nuness?tab=repositories"><img src="https://img.shields.io/badge/PROJETOS-FFB6C1?style=for-the-badge&logo=github&logoColor=D81B60" /></a>
-        </p>
-        <br/>
-      </td>
-    </tr>
-  </table>
+  <p>
+    <i>"Transformando ideias em código limpo e interfaces com personalidade."</i>
+  </p>
+  <p>
+    <a href="https://linkedin.com"><img src="https://img.shields.io/badge/LINKEDIN-4A152C?style=for-the-badge&logo=linkedin&logoColor=FAF7F8" /></a>
+    <a href="mailto:seuemail@exemplo.com"><img src="https://img.shields.io/badge/E--MAIL-9E4762?style=for-the-badge&logo=gmail&logoColor=FAF7F8" /></a>
+    <a href="https://github.com/rafaela-nuness?tab=repositories"><img src="https://img.shields.io/badge/PROJETOS-D4A5B2?style=for-the-badge&logo=github&logoColor=4A152C" /></a>
+  </p>
 </div>
 
-<br/>
+<br/><br/>
 
-<!-- SEÇÃO EDITORIAL CENTRAL -->
+<!-- 3. TÍTULO EDITORIAL + ÍCONES MINIMALISTAS -->
 <div align="center">
-  <h2><i>WHAT'S</i> IN MY STACK?</h2>
-  <p>Ferramentas e linguagens que fazem parte do meu dia a dia de estudos e criação</p>
+  <!-- Se criar a imagem do título no Canva, use a linha abaixo: -->
+  <!-- <img src="./titulo-stack.png" width="550" alt="What's in my stack" /> -->
+  
+  <!-- Enquanto não sobe a imagem, este cabeçalho mantém o visual limpo: -->
+  <h3>✦ &nbsp; W H A T ' S &nbsp; I N &nbsp; M Y &nbsp; S T A C K &nbsp; ✦</h3>
   <br/>
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,python,git,figma&theme=light" />
 </div>
 
-<br/>
+<br/><br/>
 
-<!-- GRADE DE 4 CARDS (Inspirada na seção "Thrills & Delights" da imagem) -->
+<!-- 4. GRADE DOS 4 CARTÕES VERTICAIS (Estilo "Thrills & Delights" da referência) -->
 <div align="center">
-  <h3>HIGHLIGHTS & FOCUS</h3>
-  <table>
-    <tr>
-      <td width="25%" valign="top" align="center">
-        <h4>01. FRONT-END</h4>
-        <p>Interfaces responsivas, modernas e focadas na experiência do usuário.</p>
-      </td>
-      <td width="25%" valign="top" align="center">
-        <h4>02. BACK-END</h4>
-        <p>Lógica de programação, APIs e estruturação de dados eficientes.</p>
-      </td>
-      <td width="25%" valign="top" align="center">
-        <h4>03. UI / DESIGN</h4>
-        <p>Prototipação, harmonia visual, tipografia e atenção aos detalhes.</p>
-      </td>
-      <td width="25%" valign="top" align="center">
-        <h4>04. APRENDIZADO</h4>
-        <p>Evolução constante através de projetos práticos e novos desafios.</p>
-      </td>
-    </tr>
-  </table>
+  <h3>H I G H L I G H T S</h3>
+  <p>
+    <img src="./card-1.png" width="23%" />
+    &nbsp;
+    <img src="./card-2.png" width="23%" />
+    &nbsp;
+    <img src="./card-3.png" width="23%" />
+    &nbsp;
+    <img src="./card-4.png" width="23%" />
+  </p>
+</div>
+
+<br/><br/>
+
+<!-- 5. ESTATÍSTICAS ESTÁVEIS (Servidor alternativo que não dá erro) -->
+<div align="center">
+  <h3>G I T H U B &nbsp; A N A L Y T I C S</h3>
+  <br/>
+  <img height="165em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=rafaela-nuness&show_icons=true&title_color=4A152C&icon_color=9E4762&text_color=4A152C&bg_color=FAF7F8&border_color=E5C8D1&hide_border=false"/>
+  <img height="165em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=rafaela-nuness&layout=compact&langs_count=6&title_color=4A152C&text_color=4A152C&bg_color=FAF7F8&border_color=E5C8D1"/>
 </div>
 
 <br/>
 
-<!-- ESTATÍSTICAS EM ROSA E BRANCO -->
+<!-- 6. RODAPÉ SUTIL -->
 <div align="center">
-  <h3>GITHUB ANALYTICS</h3>
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=rafaela-nuness&show_icons=true&title_color=D81B60&icon_color=FF69B4&text_color=4A4A4A&bg_color=FFFFFF&border_color=FFB6C1&include_all_commits=true&count_private=true"/>
-  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rafaela-nuness&layout=compact&langs_count=6&title_color=D81B60&text_color=4A4A4A&bg_color=FFFFFF&border_color=FFB6C1"/>
-</div>
-
-<br/>
-
-<!-- BANNER RODAPÉ -->
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FFB6C1,50:FF69B4,100:D81B60&height=110&section=footer" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:F4E6EA,50:9E4762,100:4A152C&height=90&section=footer" />
 </div>
