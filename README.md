@@ -46,14 +46,15 @@
 <br/><br/>
 
 <!-- ESTATÍSTICAS DO GITHUB -->
+
 <div align="center">
   <h3>✦ MÉTRICAS DO GITHUB ✦</h3>
   <br/>
-  <img height="165em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=rafaela-nuness&show_icons=true&title_color=4A152C&icon_color=C86D82&text_color=4A152C&bg_color=FDF8F9&border_color=F5D6DB&hide_border=false&locale=pt-br"/>
-  <img height="165em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=rafaela-nuness&layout=compact&langs_count=6&title_color=4A152C&text_color=4A152C&bg_color=FDF8F9&border_color=F5D6DB&locale=pt-br"/>
+  <img height="165em" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rafaela-nuness&theme=default&title_color=4A152C&icon_color=C86D82&text_color=4A152C&bg_color=FDF8F9" />
+  <br/><br/>
+  <img height="160em" src="https://streak-stats.demolab.com?user=rafaela-nuness&theme=default&background=FDF8F9&border=F5D6DB&ring=C86D82&fire=9E4762&currStreakLabel=4A152C&sideLabels=4A152C&currStreakNum=4A152C&sideNums=4A152C&dates=9E4762&locale=pt_BR" />
+  <img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rafaela-nuness&theme=default&title_color=4A152C&text_color=4A152C&bg_color=FDF8F9" />
 </div>
-
-<br/>
 
 <!-- RODAPÉ ONDULADO -->
 <div align="center">
