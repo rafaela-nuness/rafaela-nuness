@@ -1,6 +1,6 @@
 <!-- BANNER EDITORIAL TOPO -->
 <div align="center">
-  <img src="./banner-rafaela.jpg" width="100%" alt="Rafaela Nunes - Desenvolvedora Criativa" />
+  <img src="./banner-rafaela.jpeg" width="100%" alt="Rafaela Nunes - Desenvolvedora Criativa" />
 </div>
 
 <br/>
@@ -33,13 +33,13 @@
   <h3>✦ DESTAQUES & FOCO ✦</h3>
   <br/>
   <p>
-    <img src="./card-01.jpg" width="23%" alt="01. FRONT-END" />
+    <img src="./card-01.png" width="23%" alt="01. FRONT-END" />
     &nbsp;
-    <img src="./card-02.jpg" width="23%" alt="02. BACK-END" />
+    <img src="./card-02.png" width="23%" alt="02. BACK-END" />
     &nbsp;
-    <img src="./card-03.jpg" width="23%" alt="03. UI / DESIGN" />
+    <img src="./card-03.png" width="23%" alt="03. UI / DESIGN" />
     &nbsp;
-    <img src="./card-04.jpg" width="23%" alt="04. APRENDIZADO" />
+    <img src="./card-04.png" width="23%" alt="04. APRENDIZADO" />
   </p>
 </div>
 
